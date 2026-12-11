@@ -1,6 +1,6 @@
 # Glass Can
 
-A trash can that floats on your Mac's screen, so you can throw things away without waiting for the Dock.
+Bring back an old school trash can that sits in the lower right or wherever you want on your Mac's screen, so you can drag items into it without needing the dock. 
 
 - **Drop files or folders on it** to move them to the Trash. "Put Back" still works.
 - **Drop a disk on it** to eject it, just like the Dock.
